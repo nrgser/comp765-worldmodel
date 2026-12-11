@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+# data and outputs are private: never commit them
+*.png
+*.jpg
+*.pdf
+*.mp4
+*.npz
+*.npy
+*.pt
+*.pkl
+*.pkl.gz
+*.csv
+*.json
+*.ply
+*.zip
+logs/
+deckimg/

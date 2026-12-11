@@ -1,0 +1,39 @@
+# Latent world models for planning in a NeRF-rendered store aisle (COMP 765)
+
+Code for a course project that trains action-conditioned latent world models on NeRF renders of one
+store aisle and plans with them (CEM-MPC) to reach shelves, then compares the planned routes with real
+shopper trajectories.
+
+**Code only.** The store data is private and not included: NeRF models and renders, the store layout,
+shopper tracking data, and every derived file (features, splits, checkpoints, figures). The scripts
+therefore do not run as is; they are shared for reading. Shelves are named `SA`, `SB` and `SC`, and
+the LERF text queries `query_a`, `query_b` and `query_c`; the mapping to the real layout ids (`AISLE`,
+`SHELVES`, `GOAL_SPEC`) is left empty on purpose.
+
+## Layout
+
+| Path | What it is |
+|---|---|
+| `common.py`, `01`–`07` | First version: sparse grid of views, DINOv2 patch world model, CEM planner, attention-selected tokens, comparison with shoppers |
+| `v2/dense.py`, `v2/wm2.py` | Second version: dense 0.25 m × 16-heading environment, splits, goal sets, models and the planner |
+| `v2/10`–`v2/14` | Dense renders → features → environment and splits → training → planning |
+| `v2/17_lewm.py`, `v2/31_finetune_dino.py` | JEPA world model (LeWorldModel-style) and fine-tuned DINOv2 + JEPA head |
+| `v2/15`, `v2/21`, `v2/28`–`v2/29`, `v2/33`–`v2/37` | Planner vs shoppers: first-move agreement, habit cost, learned shopper policy, path evaluation |
+| `v2/16`, `v2/20`, `v2/24`–`v2/25` | Attention-selected tokens, bounds, distance and action signal tests |
+| `v2/18`, `v2/19`, `v2/22`, `v2/23`, `v2/26`, `v2/27`, `v2/30`, `v2/32`, `v2/38` | Report tables, figures and videos |
+| `v2/run_*.sh` | Full pipeline runs (set `LOG_DIR`) |
+
+## Models compared
+
+1. Frozen DINOv2 ViT-S/14 patch features + transformer patch predictor (DINO-WM-style)
+2. Frozen DINOv2 CLS token + JEPA head
+3. Fine-tuned DINOv2 CLS token + JEPA head
+4. ViT-Tiny trained from scratch + JEPA head with SIGReg (LeWorldModel-style)
+
+Each is trained with 3 seeds; planning uses the same CEM-MPC planner for all models.
+
+## Requirements
+
+Python 3.10, see `requirements.txt` (PyTorch 2.1 with CUDA). The scripts also import the project's
+private data pipeline (`worldmodel.config`, the salience and shelf-approach pipelines), which is not
+part of this repository.
