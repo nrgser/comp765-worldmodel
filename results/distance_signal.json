@@ -1,0 +1,50 @@
+[
+  {
+    "split": "strict interpolation (never-seen views)",
+    "encoder": "DINOv2 CLS (frozen)",
+    "rho": 0.4225974913759066,
+    "lo": 0.33584536699970985,
+    "hi": 0.5064533447644338,
+    "n": 1140
+  },
+  {
+    "split": "strict interpolation (never-seen views)",
+    "encoder": "DINOv2 patch (frozen)",
+    "rho": 0.3946862963096876,
+    "lo": 0.3021942011909824,
+    "hi": 0.48284932953539456,
+    "n": 1140
+  },
+  {
+    "split": "strict interpolation (never-seen views)",
+    "encoder": "JEPA (trained)",
+    "rho": 0.23505100757531397,
+    "lo": 0.13262080768122653,
+    "hi": 0.34583021759926774,
+    "n": 1140
+  },
+  {
+    "split": "unseen region",
+    "encoder": "DINOv2 CLS (frozen)",
+    "rho": 0.7174233874760959,
+    "lo": 0.6580387596792411,
+    "hi": 0.7692245884560361,
+    "n": 912
+  },
+  {
+    "split": "unseen region",
+    "encoder": "DINOv2 patch (frozen)",
+    "rho": 0.5607386418194166,
+    "lo": 0.4785234289498537,
+    "hi": 0.6331259392270733,
+    "n": 912
+  },
+  {
+    "split": "unseen region",
+    "encoder": "JEPA (trained)",
+    "rho": 0.4803410194342981,
+    "lo": 0.450698654150854,
+    "hi": 0.6096866220387894,
+    "n": 912
+  }
+]

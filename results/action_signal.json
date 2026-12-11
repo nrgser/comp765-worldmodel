@@ -1,0 +1,142 @@
+[
+  {
+    "split": "strict interpolation (never-seen views)",
+    "model": "chance (random action)",
+    "how": "\u2014",
+    "acc": 0.2634502923976608,
+    "lo": NaN,
+    "hi": NaN,
+    "sd": NaN,
+    "n": NaN
+  },
+  {
+    "split": "strict interpolation (never-seen views)",
+    "model": "DINOv2 patch",
+    "how": "imagined (model's prediction)",
+    "acc": 0.5538011695906432,
+    "lo": 0.5298245614035088,
+    "hi": 0.5792397660818713,
+    "sd": 0.004987930441295855,
+    "n": 1140.0
+  },
+  {
+    "split": "strict interpolation (never-seen views)",
+    "model": "DINOv2 patch",
+    "how": "real next view (perfect predictor)",
+    "acc": 0.5096491228070176,
+    "lo": 0.47982456140350876,
+    "hi": 0.5394736842105263,
+    "sd": 0.0,
+    "n": 1140.0
+  },
+  {
+    "split": "strict interpolation (never-seen views)",
+    "model": "DINOv2 CLS",
+    "how": "imagined (model's prediction)",
+    "acc": 0.5584795321637428,
+    "lo": 0.5344956140350877,
+    "hi": 0.5807090643274854,
+    "sd": 0.0092140065828004,
+    "n": 1140.0
+  },
+  {
+    "split": "strict interpolation (never-seen views)",
+    "model": "DINOv2 CLS",
+    "how": "real next view (perfect predictor)",
+    "acc": 0.5350877192982456,
+    "lo": 0.5052631578947369,
+    "hi": 0.5631578947368421,
+    "sd": 0.0,
+    "n": 1140.0
+  },
+  {
+    "split": "strict interpolation (never-seen views)",
+    "model": "JEPA",
+    "how": "imagined (model's prediction)",
+    "acc": 0.43216374269005847,
+    "lo": 0.41023391812865495,
+    "hi": 0.45292397660818706,
+    "sd": 0.02061559033575711,
+    "n": 1140.0
+  },
+  {
+    "split": "strict interpolation (never-seen views)",
+    "model": "JEPA",
+    "how": "real next view (perfect predictor)",
+    "acc": 0.4245614035087719,
+    "lo": 0.4026242690058479,
+    "hi": 0.4473684210526316,
+    "sd": 0.010635399695598373,
+    "n": 1140.0
+  },
+  {
+    "split": "unseen region",
+    "model": "chance (random action)",
+    "how": "\u2014",
+    "acc": 0.2640716374269006,
+    "lo": NaN,
+    "hi": NaN,
+    "sd": NaN,
+    "n": NaN
+  },
+  {
+    "split": "unseen region",
+    "model": "DINOv2 patch",
+    "how": "imagined (model's prediction)",
+    "acc": 0.5734649122807017,
+    "lo": 0.5456871345029239,
+    "hi": 0.5994152046783626,
+    "sd": 0.004779494455636674,
+    "n": 912.0
+  },
+  {
+    "split": "unseen region",
+    "model": "DINOv2 patch",
+    "how": "real next view (perfect predictor)",
+    "acc": 0.5252192982456141,
+    "lo": 0.4923245614035088,
+    "hi": 0.555921052631579,
+    "sd": 0.0,
+    "n": 912.0
+  },
+  {
+    "split": "unseen region",
+    "model": "DINOv2 CLS",
+    "how": "imagined (model's prediction)",
+    "acc": 0.5701754385964912,
+    "lo": 0.5467744883040936,
+    "hi": 0.5935763888888889,
+    "sd": 0.035139079734565926,
+    "n": 912.0
+  },
+  {
+    "split": "unseen region",
+    "model": "DINOv2 CLS",
+    "how": "real next view (perfect predictor)",
+    "acc": 0.5712719298245614,
+    "lo": 0.5394736842105263,
+    "hi": 0.6030701754385965,
+    "sd": 0.0,
+    "n": 912.0
+  },
+  {
+    "split": "unseen region",
+    "model": "JEPA",
+    "how": "imagined (model's prediction)",
+    "acc": 0.4696637426900585,
+    "lo": 0.4444353070175439,
+    "hi": 0.4956231725146198,
+    "sd": 0.025909076898314752,
+    "n": 912.0
+  },
+  {
+    "split": "unseen region",
+    "model": "JEPA",
+    "how": "real next view (perfect predictor)",
+    "acc": 0.4444444444444445,
+    "lo": 0.41921600877192977,
+    "hi": 0.46966374269005845,
+    "sd": 0.022157082699163257,
+    "n": 912.0
+  }
+]

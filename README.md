@@ -32,6 +32,19 @@ the LERF text queries `query_a`, `query_b` and `query_c`; the mapping to the rea
 
 Each is trained with 3 seeds; planning uses the same CEM-MPC planner for all models.
 
+## Results tables (`results/`)
+
+Aggregate outputs only (no per-visit rows, ids or dates); shelves renamed `SA` / `SB` / `SC`.
+
+| File | From | Contents |
+|---|---|---|
+| `path_eval.csv`, `path_eval.json` | `v2/36_path_eval.py` | Path-level metrics with 95% CIs per planner and shopper group; selected hyper-parameters and validation results |
+| `path_eval_sensitivity.csv`, `path_eval_combined.csv` | `v2/37_path_eval_sensitivity.py` | Sensitivity rows, and the combined table without duplicates |
+| `distance_signal.csv` / `.json` | `v2/24_distance_signal.py` | Latent distance vs shortest-path distance (Spearman rho, CI) per split, goal and encoder |
+| `action_signal.csv` / `.json` | `v2/25_action_signal.py` | Correct-action selection accuracy per split and model |
+| `shopper_policy.json`, `shopper_policy_sweep.csv` | `v2/29_shopper_policy.py` | Learned shopper policy: next-move accuracy, planner-with-prior results, weight sweep and selected weight |
+| `habit_planner.json`, `habit_sweep.csv` | `v2/28_habit_planner.py` | Habit-cost planner: validation sweep and selected weight |
+
 ## Requirements
 
 Python 3.10, see `requirements.txt` (PyTorch 2.1 with CUDA). The scripts also import the project's

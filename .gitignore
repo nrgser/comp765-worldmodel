@@ -16,3 +16,8 @@ __pycache__/
 *.zip
 logs/
 deckimg/
+
+# shared result tables (aggregates only)
+!results/
+!results/*.csv
+!results/*.json

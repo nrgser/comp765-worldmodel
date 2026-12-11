@@ -1,0 +1,15 @@
+split,model,how,acc,lo,hi,sd,n
+strict interpolation (never-seen views),chance (random action),—,0.2634502923976608,,,,
+strict interpolation (never-seen views),DINOv2 patch,imagined (model's prediction),0.5538011695906432,0.5298245614035088,0.5792397660818713,0.004987930441295855,1140.0
+strict interpolation (never-seen views),DINOv2 patch,real next view (perfect predictor),0.5096491228070176,0.47982456140350876,0.5394736842105263,0.0,1140.0
+strict interpolation (never-seen views),DINOv2 CLS,imagined (model's prediction),0.5584795321637428,0.5344956140350877,0.5807090643274854,0.0092140065828004,1140.0
+strict interpolation (never-seen views),DINOv2 CLS,real next view (perfect predictor),0.5350877192982456,0.5052631578947369,0.5631578947368421,0.0,1140.0
+strict interpolation (never-seen views),JEPA,imagined (model's prediction),0.43216374269005847,0.41023391812865495,0.45292397660818706,0.02061559033575711,1140.0
+strict interpolation (never-seen views),JEPA,real next view (perfect predictor),0.4245614035087719,0.4026242690058479,0.4473684210526316,0.010635399695598373,1140.0
+unseen region,chance (random action),—,0.2640716374269006,,,,
+unseen region,DINOv2 patch,imagined (model's prediction),0.5734649122807017,0.5456871345029239,0.5994152046783626,0.004779494455636674,912.0
+unseen region,DINOv2 patch,real next view (perfect predictor),0.5252192982456141,0.4923245614035088,0.555921052631579,0.0,912.0
+unseen region,DINOv2 CLS,imagined (model's prediction),0.5701754385964912,0.5467744883040936,0.5935763888888889,0.035139079734565926,912.0
+unseen region,DINOv2 CLS,real next view (perfect predictor),0.5712719298245614,0.5394736842105263,0.6030701754385965,0.0,912.0
+unseen region,JEPA,imagined (model's prediction),0.4696637426900585,0.4444353070175439,0.4956231725146198,0.025909076898314752,912.0
+unseen region,JEPA,real next view (perfect predictor),0.4444444444444445,0.41921600877192977,0.46966374269005845,0.022157082699163257,912.0
